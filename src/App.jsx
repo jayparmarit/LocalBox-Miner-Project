@@ -1,17 +1,20 @@
-import React from "react";
-import LocalBoxContext from "./Components/LocalBoxContext";
-import LocalBoxForm from "./Components/LocalBoxForm";
-import LocalBoxList from "./Components/LocalBoxList";
+import React from 'react'
+import InputForm from './Components/InputForm'
+import ExpenseContext from './Components/ExpenseContext'
+import ExpenseList from './Components/ExpenseList'
+import ExpenseData from './Components/ExpenseData'
+
 
 const App = () => {
   return (
     <>
-      <LocalBoxContext>
-        <LocalBoxForm />
-        <LocalBoxList />
-      </LocalBoxContext>
+      <ExpenseContext>
+        <InputForm />
+        <ExpenseData />
+        <ExpenseList />
+      </ExpenseContext>
     </>
-  );
-};
+  )
+}
 
-export default App;
+export default App
